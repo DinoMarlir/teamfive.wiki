@@ -8,7 +8,7 @@ In this entry in the documentation you will learn how to create such `Components
 
 First you have to add the `TeamFive-Base` as a dependency. This is not yet available on Maven Central, but this will happen soon. It is important that you set the `scope` to `provided` in Maven and use `compileOnly` in Gradle so that the `TeamFive-Base` is not packed into the jar if you use shadowJar.
 
-### Example
+### Dependency Example
 
 **Gradle**
 ```kotlin
@@ -43,7 +43,7 @@ From this point you can implement two methods:
 | enable  | calls when the base starts |
 | disable | calls when the base stops  |
 
-
+### Example Component
 ```kotlin
 import de.airblocks.teamfive.base.component.BaseComponent
 
