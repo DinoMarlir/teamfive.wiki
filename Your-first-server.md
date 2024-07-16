@@ -100,7 +100,7 @@ class YourFirstServer(id: String, displayName: String): GameServer(id, displayNa
 To start a server, you must first register it in the [`GameServerFactory`](https://github.com/DinoMarlir/teamfive/blob/master/base/src/main/kotlin/de/airblocks/teamfive/base/server/GameServerFactory.kt). Then you can start it in the [`GameServerFactory`](https://github.com/DinoMarlir/teamfive/blob/master/base/src/main/kotlin/de/airblocks/teamfive/base/server/GameServerFactory.kt).
 
 ```kotlin
-val exampleServer = ExampleServer("Example")
+val exampleServer = ExampleServer(UUID.randomUUID().toString(), "Example")
 GameServerFactory.registerServer(exampleServer)
 GameServerFactory.startServer(exampleServer)
 ```
