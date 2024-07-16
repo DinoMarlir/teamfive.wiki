@@ -79,3 +79,8 @@ So that the TeamFive Base knows where the Entrypoint class is located, you now h
 | authors     | the authors of the component    |
 | version     | the version of the component    |
 | mainClass   | the Entrypoint of the component |
+
+
+## Dealing with dependencies
+Currently, there is **no** dependency loader available for components. It's still
+ work in progress, however, you can shade dependencies into your jar and relocate them.
